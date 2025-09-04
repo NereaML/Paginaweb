@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./pag_web.css">
+   
+</head>
+<body>
+
+    <header></header>
+
+    <nav>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('marcas')">Marcas</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('cosmetica')">Cosmética</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('cabello')">Cabello</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('parafarmacia')">Parafarmacia</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('blog')">Blog</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('somos')">Quienes somos</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('contacto')">Contacto</a>
+    </nav>
+
+    <main>
+        <section id="inicio">
+          
+            <div class="contenido">
+                <div class="texto">
+                    <h2>Bienvenido a [Nombre], tu aliado en cuidado personal y belleza.</h2>
+                  
+                    <p>En [Nombre], entendemos que tu bienestar y autoestima son fundamentales. Por eso, te ofrecemos una atención personalizada de alta calidad, para satisfacer todas tus necesidades de cuidado personal.</p>
+                    <p>Cuidado del cabello, facial y corporal: Ya sea que busques una solución profesional para problemas específicos o productos de uso diario para mantener tu piel y cabello radiantes.</p>
+                </div>
+               
+                <img src="imagenes_html/img4.avif" alt="Imagen de ejemplo">
+            </div>
+        </section>
+
+        <section id="marcas">
+            <h2> Calidad y Confianza en Cada Producto.</h2>
+            <p>Trabajamos con las mejores marcas de productos cosméticos para ofrecerte lo último en innovación y calidad y nos aseguramos de que cada marca en nuestra selección cumpla con los más altos estándares de eficacia y seguridad.</p>
+            <p>Desde marcas de prestigio internacional hasta opciones más especializadas, encontrarás productos para el cuidado de tu piel, cabello y cuerpo que se adaptan a todas tus necesidades y preferencias. Confía en las mejores marcas para realzar tu belleza natural.</p>
+        </section>
+
+        <section id="cosmetica">
+            <h2> Productos Cosméticos para una Belleza Natural y Radiante.</h2>
+            <p>En esta sección te ofrecemos una cuidadosa selección de productos cosméticos faciales y corporales diseñados para resaltar tu belleza natural. Desde cremas hidratantes y limpiadoras hasta exfoliantes y aceites, nuestros productos están formulados para nutrir, hidratar y rejuvenecer tu piel. </p>
+            <p>Ya sea que busques un cuidado diario o un tratamiento especializado, tenemos lo que necesitas para mantener tu rostro y cuerpo radiantes y saludables.</p>
+        </section>
+
+        <section id="cabello">
+            <h2>Salud y Belleza en Cada Hebra.</h2>
+            <p>Podrás encontrar desde soluciones para la caída y el cabello dañado hasta opciones para mantenerlo sano y brillante. Nuestra selección incluye productos farmacéuticos y de venta libre, formulados con ingredientes naturales y tecnología avanzada para nutrir, fortalecer y proteger tu cabello. </p>   
+            <p>Tanto si buscas un cuidado diario o tratamiento especializado, tenemos lo que necesitas para que tu melena luzca radiante y saludable.</p>
+        </section>
+
+        <section id="parafarmacia">
+            <h2>Cuidado Profesional a Tu Alcance.</h2>
+            <p>Contamos con una amplia gama de productos de parafarmacia diseñados para ofrecerte soluciones de cuidado personal respaldadas por la ciencia. Desde tratamientos dermatológicos y capilares hasta productos para la salud general, tenemos todo lo que necesitas para mantener tu bienestar, garantizando calidad, eficacia y seguridad para tu piel, cabello y salud. </p>   
+            <p>Confía en nosotros para encontrar lo mejor en cuidado personal.</p>
+        </section>
+
+        <section id="blog">
+            <h2>Descubre nuestro blog.</h2>
+            <p>En nuestro blog, encontrarás artículos útiles,tutoriales, consejos de expertos y las últimas tendencias en el mundo de la belleza. Aprende a cuidar tu piel y cabello con las mejores recomendaciones, resuelve tus dudas sobre productos y encuentra inspiración para tu rutina de belleza.</p>
+            <p>Ya sea que estés buscando recomendaciones de productos o información sobre nuevas tendencias, nuestro blog está diseñado para ser tu fuente de inspiración y conocimiento.</p>
+        </section>
+
+        <section id="somos">
+            <h2>¿Quiénes somos?</h2>
+            <p>Somos un equipo de apasionados por la belleza y el bienestar, comprometidos con ofrecer productos cosméticos de la más alta calidad para que te sientas bien por dentro y por fuera.</p>
+            <p>Creemos que cada persona merece sentirse cómoda y confiada con su piel, cabello y cuerpo, y nuestro objetivo es proporcionarte las herramientas para lograrlo.</p>
+            <h4>Nuestra filosofía.</h4>
+            <p>Nos inspiramos en la naturaleza, la innovación y la ciencia para ofrecerte lo mejor de cada mundo. Desde ingredientes naturales hasta fórmulas avanzadas, nos aseguramos de que nuestros productos sean efectivos, seguros y adecuados para todo tipo de piel y cabello. Creemos en la belleza como un reflejo del bienestar, por eso cada uno de nuestros productos está pensado para ser una herramienta que no solo embellezca, sino que también cuide y respete tu cuerpo.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctanos:</h2>
+            <p>Si deseas atención personalizada, completa el siguiente formulario:</p>
+            <form action="procesar-formulario" method="post">
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+                <input type="email" name="correo" placeholder="Tu correo" required>
+                <textarea name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Página prueba - Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Función para mostrar la sección correspondiente y ocultar las demás
+        function mostrarSeccion(sectionId) {
+            // Primero ocultamos todas las secciones
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Luego mostramos la sección activa
+            const activeSection = document.getElementById(sectionId);
+            activeSection.classList.add('active');
+        }
+
+        // Por defecto, mostramos la sección de "inicio"
+        window.onload = function() {
+            mostrarSeccion('inicio');
+        };
+    </script>
+
+</body>
+</html>
